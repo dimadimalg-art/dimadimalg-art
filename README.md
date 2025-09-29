@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I’m Dima
 
-<!--
-**dimadimalg-art/dimadimalg-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like building fun side projects, meme tools and experimenting with new ideas.  
+Sometimes I code simple smart contracts, dashboards or generators just for learning.
 
-Here are some ideas to get you started:
+📫 Contacts: | [Twitter](https://x.com/ApeInJose)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🪙 MemeFi Projects
+- **meme-token-contract** — simple ERC20 contract for a meme token (for practice only)
+- **meme-landing** — landing page demo for a meme project
+- **meme-dashboard** — basic dashboard with charts & stats
+
+## ⚡️ About me
+- 🌱 learning Solidity and frontend  
+- 🐸 fan of memes and automation  
+- 💡 open for collaborations
